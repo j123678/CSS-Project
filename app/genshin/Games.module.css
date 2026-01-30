@@ -1,0 +1,172 @@
+/*  
+ * Name: Kam Wei Hong   
+ * Student ID: S10267265D  
+ * Implemented: Full development of the page, including layout, design, and functionality.  
+ */
+
+ .gamePage {
+  background: linear-gradient(to bottom, #2a004f, #3b1b75, #1a1a2e, #000000);
+  color: white;
+  min-height: 100vh;
+  padding: 50px 20px;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Hero Section - Contains the title and video */
+.heroSection {
+  text-align: center;
+  margin-bottom: 40px;
+  background: linear-gradient(to right, #1a1a2e, #16213e);
+  padding: 30px 0;
+  border-radius: 12px;
+  box-shadow: 0px 4px 15px rgba(255, 255, 255, 0.1);
+}
+
+.gameTitle {
+  font-size: 3rem;
+  font-weight: bold;
+  color: white; /* Fallback for unsupported browsers */
+  text-transform: uppercase;
+  background: linear-gradient(to right, #38bdf8, #a855f7);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+
+.heroVideo {
+  width: 80%;
+  height: 450px;
+  border-radius: 12px;
+  box-shadow: 0px 5px 20px rgba(255, 255, 255, 0.3);
+  transition: transform 0.3s ease-in-out;
+}
+
+.heroVideo:hover {
+  transform: scale(1.02);
+}
+
+/* Ratings & Features Section */
+.ratingSection {
+  text-align: center;
+  margin-bottom: 40px;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 10px rgba(255, 255, 255, 0.15);
+}
+
+.rating {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #ffcc00;
+}
+
+.features {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.featureItem {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  text-align: center;
+  transition: all 0.3s ease-in-out;
+}
+
+.featureItem:hover {
+  background: rgba(255, 255, 255, 0.25);
+  transform: scale(1.08);
+}
+
+/* Reviews Section - Displays critic reviews */
+.reviewSection {
+  text-align: center;
+  margin-bottom: 40px;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 10px rgba(255, 255, 255, 0.2);
+}
+
+.reviewTitle {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: white; /* Fallback for unsupported browsers */
+  background: linear-gradient(to right, #38bdf8, #a855f7);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+
+.reviewStats {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.reviewItem {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 18px 25px;
+  border-radius: 8px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-align: center;
+  color: #38bdf8;
+  transition: all 0.3s ease-in-out;
+}
+
+.reviewItem:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: scale(1.08);
+}
+
+.reviewItem span {
+  display: block;
+  font-size: 1rem;
+  color: #ddd;
+}
+
+/* Game Description Section */
+.gameContent {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 25px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  box-shadow: 0px 4px 15px rgba(255, 255, 255, 0.15);
+  transition: all 0.3s ease-in-out;
+}
+
+.gameContent:hover {
+  transform: scale(1.02);
+}
+
+.sectionTitle {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 15px;
+  border-bottom: 3px solid #38bdf8;
+  padding-bottom: 5px;
+  transition: border 0.3s ease-in-out;
+}
+
+.sectionTitle:hover {
+  border-bottom: 3px solid #a855f7;
+}
+
+/* Game Description Text */
+.gameContent p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #ddd;
+}

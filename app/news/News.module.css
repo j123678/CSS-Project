@@ -1,0 +1,106 @@
+/*  
+ * Name: Kam Wei Hong   
+ * Student ID: S10267265D  
+ * Implemented: Full development of the page, including layout, design, and functionality.   
+ */
+
+/* News Page Background - Gradient (Purple -> Black -> Blue -> Purple -> Black -> Blue) */
+.newsPage {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    background: linear-gradient(to bottom, #2a004f, #000000, #003366, #2a004f, #000000, #003366);
+    min-height: 100vh;
+}
+
+/* News Header */
+.newsHeader {
+    font-size: 2.5rem;
+    font-weight: bold;
+    text-align: left;
+    padding: 20px 0;
+    color: white;
+    background: linear-gradient(to right, #4A0072, #222);
+    padding-left: 20px;
+}
+
+/* News Grid Layout */
+.newsGrid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+    padding: 40px 20px;
+}
+
+/* News Item Styling */
+.newsItem {
+    display: flex;
+    flex-direction: column;
+    background-color: rgba(255, 255, 255, 0.1); /* Slight transparency for better blend */
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(255, 255, 255, 0.2);
+    transition: transform 0.2s ease-in-out, box-shadow 0.3s ease-in-out;
+    padding: 15px;
+}
+
+    .newsItem:hover {
+        transform: scale(1.03);
+        box-shadow: 0 6px 20px rgba(255, 255, 255, 0.3);
+    }
+
+/* News Image */
+.newsImage {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* News Content */
+.newsContent {
+    padding: 15px;
+}
+
+/* Category Label */
+.newsCategory {
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: #b0b0b0;
+}
+
+/* Date */
+.newsDate {
+    font-size: 0.9rem;
+    color: #aaa;
+    margin-top: 5px;
+}
+
+/* News Title */
+.newsTitle {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: white;
+    margin-top: 8px;
+}
+
+/* Load More Button */
+.loadMoreButton {
+    display: block;
+    width: 200px;
+    margin: 30px auto;
+    padding: 12px;
+    font-size: 1rem;
+    font-weight: bold;
+    text-align: center;
+    color: white;
+    background: linear-gradient(90deg, #6a0dad, #007AFF);
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: opacity 0.3s, transform 0.2s ease-in-out;
+}
+
+    .loadMoreButton:hover {
+        opacity: 0.8;
+        transform: scale(1.05);
+    }

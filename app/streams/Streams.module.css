@@ -1,0 +1,158 @@
+/* Done By: Student ID: S10267388H 
+   Student Name: Joel Tan 
+   Implemented: Full development of the page, including layout, design, and functionality. 
+*/
+
+/* Page Background Styling */
+.streamsPage {
+  background: linear-gradient(to bottom, #2e004f, #1d2a57, #000000); /* Matches video page */
+  color: white;
+  padding: 60px 80px;
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* 🎮 Page Title */
+.pageHeader {
+  text-align: center;
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 40px;
+  text-transform: uppercase;
+  font-family: 'Poppins', sans-serif;
+
+  /* Fix: Ensures proper text visibility */
+  color: transparent;
+  background: linear-gradient(to right, #38bdf8, #a855f7);
+  -webkit-background-clip: text;
+  background-clip: text; /* Standard property (for newer browsers) */
+  -webkit-text-fill-color: transparent; /* For Safari */
+}
+
+
+
+/* Sorting Dropdown */
+.sortContainer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  margin-bottom: 1rem;
+  padding-right: 1rem;
+  color: white;
+  font-size: 1rem;
+}
+
+.sortContainer label {
+  margin-right: 0.5rem;
+}
+
+.sortDropdown {
+  background: #9147ff;
+  color: white;
+  border: none;
+  padding: 0.5rem;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.sortDropdown:hover {
+  background: #a34eff;
+  box-shadow: 0 0 10px rgba(145, 71, 255, 0.8);
+}
+
+/* Loading Indicator */
+.loadingText {
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+
+/* Streams Grid */
+.streamsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+/* Stream Cards */
+.streamCard {
+  display: flex;
+  flex-direction: column;
+  background: rgba(24, 24, 27, 0.9); /* Slightly transparent */
+  border-radius: 15px;
+  overflow: hidden;
+  text-decoration: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(5px);
+}
+
+.streamCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(145, 71, 255, 0.8);
+}
+
+/* Stream Thumbnail */
+.streamThumbnail {
+  position: relative;
+}
+
+.streamThumbnail img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-bottom: 2px solid #9147ff;
+}
+
+/* LIVE Badge */
+.liveBadge {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  background-color: red;
+  color: white;
+  padding: 5px 8px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+/* Stream Info */
+.streamInfo {
+  padding: 0.8rem;
+}
+
+.streamerName {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: white;
+}
+
+.streamGame {
+  font-size: 0.9rem;
+  color: #a3a3a3;
+}
+
+.streamViewers {
+  font-size: 0.9rem;
+  color: #ffcc00;
+  font-weight: bold;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .streamsGrid {
+      grid-template-columns: repeat(2, 1fr); /* 2 streams per row */
+  }
+}
+
+@media (max-width: 480px) {
+  .streamsGrid {
+      grid-template-columns: 1fr; /* 1 stream per row on mobile */
+  }
+}

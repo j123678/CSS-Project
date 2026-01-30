@@ -1,0 +1,107 @@
+/*  
+ * Name: Kam Wei Hong   
+ * Student ID: S10267265D  
+ * Implemented: Full development of the page, including layout, design, and functionality.  
+ */
+/* General Page Styling */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Inter:wght@300;400;600;700&display=swap');
+
+.videoPage {
+    background: linear-gradient(to bottom, #2e004f, #1d2a57, #000000);
+    color: white;
+    padding: 60px 80px;
+    min-height: 100vh;
+    font-family: 'Poppins', 'Inter', sans-serif; 
+}
+
+
+.videoHeader {
+    text-align: center;
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 40px;
+    text-transform: uppercase;
+    color: #ffffff;
+    background: linear-gradient(to right, #38bdf8, #a855f7);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-family: 'Poppins', sans-serif; 
+}
+
+.videoSection {
+    margin-bottom: 70px;
+}
+
+.videoText {
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin: 10px;
+    color: #e2e8f0;
+    text-align: center;
+    font-family: 'Inter', sans-serif;
+}
+
+
+    .videoTitle:hover {
+        border-bottom: 4px solid #a855f7;
+    }
+
+.videoGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 videos per row */
+    gap: 30px; 
+    justify-content: center;
+}
+
+.videoItem {
+    background: #111827;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    padding: 10px;
+    border: 2px solid transparent;
+}
+
+    .videoItem:hover {
+        transform: translateY(-8px);
+        box-shadow: 0px 5px 20px rgba(255, 255, 255, 0.2);
+        border: 2px solid #38bdf8;
+    }
+
+.videoThumbnail {
+    width: 100%;
+    border-radius: 10px;
+    transition: opacity 0.3s ease-in-out;
+}
+
+    .videoThumbnail:hover {
+        opacity: 0.8;
+    }
+
+.videoText {
+    font-size: 1rem;
+    font-weight: bold;
+    margin: 15px;
+    color: #e2e8f0;
+    text-align: center;
+    font-family: 'Inter', sans-serif; /* Video text font */
+}
+
+.moreButton {
+    display: block;
+    margin: 30px auto;
+    padding: 12px 24px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: white;
+    background: linear-gradient(to right, #38bdf8, #a855f7);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease-in-out, transform 0.2s ease-in-out;
+}
+
+    .moreButton:hover {
+        background: linear-gradient(to right, #a855f7, #38bdf8);
+        transform: scale(1.05);
+    }

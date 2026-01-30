@@ -1,95 +1,77 @@
-import Image from 'next/image'
-import styles from './page.module.css'
+/* Done By: Student ID: S10267388H 
+   Student Name: Joel Tan 
+   Implemented: Full development of the page, including layout, design, and functionality. 
+*/
 
+// Import the CSS module for styling
+import styles from './page.module.css';
+
+// Define the main homepage component
 export default function Home() {
   return (
-    <main className={styles.main}>
-      <div className={styles.description}>
-        <p>
-          Get started by editing&nbsp;
-          <code className={styles.code}>app/page.js</code>
-        </p>
-        <div>
-          <a
-            href="https://vercel.com?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            By{' '}
-            <Image
-              src="/vercel.svg"
-              alt="Vercel Logo"
-              className={styles.vercelLogo}
-              width={100}
-              height={24}
-              priority
+    <div className={styles.hero}> {/* Main hero section containing the welcome message */}
+      
+      {/* Title Section */}
+      <section>
+        <h1>Welcome to HuYaverse Games Hub</h1>
+      </section>
+
+      {/* Featured Games Section */}
+      <section className={styles.featuredGames}>
+        <h2>Featured Games</h2>
+        
+        {/* Grid layout for game cards */}
+        <div className={styles.gamesGrid}>
+
+          {/* Honkai Star Rail Card */}
+          <div className={styles.gameCard}>
+            <img
+              src="/images/Honkai.jpg"
+              alt="Honkai Star Rail"
+              className={styles.gameImage}
             />
-          </a>
+            <div className={styles.gameInfo}>
+              <h3>Honkai Star Rail</h3> {/* Game title */}
+              <p>Outerworld / Turn-based Adventure</p> {/* Short description */}
+              <a href="/honkai" className={styles.learnMore}>
+                Learn More {/* Button linking to the game's page */}
+              </a>
+            </div>
+          </div>
+
+          {/* Genshin Impact Card */}
+          <div className={styles.gameCard}>
+            <img
+              src="/images/Genshin.jpg"
+              alt="Genshin Impact"
+              className={styles.gameImage}
+            />
+            <div className={styles.gameInfo}>
+              <h3>Genshin Impact</h3> {/* Game title */}
+              <p>Open-World Adventure</p> {/* Short description */}
+              <a href="/genshin" className={styles.learnMore}>
+                Learn More {/* Button linking to the game's page */}
+              </a>
+            </div>
+          </div>
+
+          {/* Zenless Zone Zero Card */}
+          <div className={styles.gameCard}>
+            <img
+              src="/images/Zenless.jpg"
+              alt="Zenless Zone Zero"
+              className={styles.gameImage}
+            />
+            <div className={styles.gameInfo}>
+              <h3>Zenless Zone Zero</h3> {/* Game title */}
+              <p>Fighting Game / Adventure</p> {/* Short description */}
+              <a href="/zenless" className={styles.learnMore}>
+                Learn More {/* Button linking to the game's page */}
+              </a>
+            </div>
+          </div>
         </div>
-      </div>
-
-      <div className={styles.center}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js Logo"
-          width={180}
-          height={37}
-          priority
-        />
-      </div>
-
-      <div className={styles.grid}>
-        <a
-          href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-          className={styles.card}
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <h2>
-            Docs <span>-&gt;</span>
-          </h2>
-          <p>Find in-depth information about Next.js features and API.</p>
-        </a>
-
-        <a
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-          className={styles.card}
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <h2>
-            Learn <span>-&gt;</span>
-          </h2>
-          <p>Learn about Next.js in an interactive course with&nbsp;quizzes!</p>
-        </a>
-
-        <a
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-          className={styles.card}
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <h2>
-            Templates <span>-&gt;</span>
-          </h2>
-          <p>Explore starter templates for Next.js.</p>
-        </a>
-
-        <a
-          href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-          className={styles.card}
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <h2>
-            Deploy <span>-&gt;</span>
-          </h2>
-          <p>
-            Instantly deploy your Next.js site to a shareable URL with Vercel.
-          </p>
-        </a>
-      </div>
-    </main>
-  )
+      </section>
+    </div>
+  );
 }

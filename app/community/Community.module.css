@@ -1,0 +1,277 @@
+/*  
+ * Name: Joel Tan   
+ * Student ID: S10267388H  
+ * Implemented: Full styling for the Community Hub, matching the game's page aesthetic.  
+ */
+
+/* 🌟 Page Background */
+.container {
+    padding: 2rem;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to bottom, #2a004f, #3b1b75, #1a1a2e, #000000); /* Same as Game Pages */
+    color: white;
+    min-height: 100vh;
+}
+
+.heroSection {
+    position: relative;
+    height: 70vh;
+    background: url('/images/community7.jpg') no-repeat center center;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    border-radius: 12px;
+    box-shadow: 0px 4px 15px rgba(255, 255, 255, 0.1);
+}
+
+
+/* 🌟 Hero Content */
+.heroContent {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.6); /* Semi-transparent black box */
+    border-radius: 10px; /* Rounded edges */
+    display: inline-block; /* Keep it compact around text */
+}
+
+
+.heroContent h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    color: white; /* Ensures high contrast */
+}
+
+.heroContent p {
+    font-size: 1.2rem;
+    color: white; /* Ensures readability */
+}
+
+
+
+/* General Discussions Title */
+.sectionTitle {
+    font-size: 2.8rem;  /* ⬆ Increased from 2.2rem */
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: #ffffff;
+    text-transform: uppercase;
+}
+
+/* General Discussions Description */
+.sectionDescription {
+    font-size: 1.5rem;  /* ⬆ Increased from 1.2rem */
+    text-align: center;
+    color: #cccccc;
+    margin-bottom: 1rem;
+}
+
+.sectionTitle:hover {
+    border-bottom: 3px solid #a855f7;
+}
+
+/* 🌟 General Content Styling */
+.content {
+    padding: 4rem 2rem;
+    background: rgba(255, 255, 255, 0.08);
+    color: white;
+    border-radius: 12px;
+    box-shadow: 0px 4px 15px rgba(255, 255, 255, 0.15);
+    transition: all 0.3s ease-in-out;
+}
+
+.content:hover {
+    transform: scale(1.02);
+}
+
+/* 🌟 Comment Box */
+.commentBox {
+    display: flex;
+    flex-direction: column;
+    background: rgba(255, 255, 255, 0.12);
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #444;
+    box-shadow: 0 4px 12px rgba(255, 255, 255, 0.2);
+    margin-bottom: 30px;
+}
+
+/* 🌟 Comment Input */
+.commentInput {
+    width: 100%;
+    height: 60px;
+    background: #1a1b26;
+    border: 1px solid #444;
+    color: white;
+    padding: 12px;
+    border-radius: 5px;
+    margin-bottom: 12px;
+    resize: none;
+}
+
+/* 🌟 Submit Button */
+.submitButton {
+    background: linear-gradient(to right, #ff9800, #e63939);
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: all 0.3s ease-in-out;
+}
+
+.submitButton:hover {
+    background: linear-gradient(to right, #e68900, #d32f2f);
+    transform: scale(1.05);
+}
+
+/* 🌟 Comment Styling */
+.comment {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    border-left: 5px solid #4a9eff;
+    transition: all 0.3s ease-in-out;
+}
+
+.comment:hover {
+    transform: scale(1.02);
+}
+
+/* 🌟 Comment Header */
+.commentHeader {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+/* 🌟 Username */
+.username {
+    font-weight: bold;
+    color: #4a9eff;
+}
+
+/* 🌟 Date */
+.date {
+    color: #999;
+}
+
+/* 🌟 Comment Text */
+.commentText {
+    margin-bottom: 10px;
+}
+
+/* 🌟 Like Button */
+.likeButton {
+    cursor: pointer;
+    font-size: 14px;
+    color: #ff4d4d;
+    transition: 0.2s;
+}
+
+.likeButton:hover {
+    transform: scale(1.1);
+}
+
+/* 🌟 Delete Button */
+.deleteButton {
+    background: linear-gradient(to right, #ff4d4d, #e63939);
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    margin-left: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: all 0.3s ease-in-out;
+}
+
+.deleteButton:hover {
+    background: linear-gradient(to right, #d32f2f, #c62828);
+    transform: scale(1.05);
+}
+
+/* 🌟 Reply Box */
+.replyBox {
+    display: flex;
+    margin-top: 10px;
+}
+
+.replyBox input {
+    flex: 1;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #444;
+    background: #1a1b26;
+    color: white;
+}
+
+.replyBox button {
+    background: linear-gradient(to right, #4a9eff, #3a7fd6);
+    color: white;
+    border: none;
+    padding: 8px;
+    margin-left: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.replyBox button:hover {
+    background: linear-gradient(to right, #3a7fd6, #2c6fc1);
+    transform: scale(1.05);
+}
+
+/* 🌟 Links Container */
+.linksContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-top: 30px;
+    margin-bottom: 40px;
+}
+
+/* 🌟 Grid Layout for Links */
+.linksGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 10px;
+}
+
+/* 🌟 Link Box Styling */
+.linkBox {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 20px;
+    text-align: center;
+    border-radius: 12px;
+    transition: transform 0.2s ease, background-color 0.3s ease;
+    box-shadow: 0 4px 10px rgba(255, 255, 255, 0.2);
+}
+
+.linkBox:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: scale(1.05);
+}
+
+/* 🌟 Link Text */
+.linkBox a {
+    color: #4a9eff;
+    text-decoration: none;
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+.linkBox a:hover {
+    color: #3a7fd6;
+    text-decoration: underline;
+}

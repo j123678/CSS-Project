@@ -1,3 +1,6 @@
+# Note: 
+Vercel deployment is not configured for this assignment; please run locally with npm install and npm run dev.
+
 # My App
 
 This is a Next.js application showcasing a gaming hub with pages for:
